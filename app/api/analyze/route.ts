@@ -2,22 +2,24 @@ import { NextRequest, NextResponse } from 'next/server'
 import { Anthropic } from '@anthropic-ai/sdk'
 import type { Trend } from '@/lib/types'
 
+// Anthropic Claude API クライアントの初期化
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 })
 
+// トレンド分析用の POST エンドポイント - Claude マルチエージェント分析
 export async function POST(request: NextRequest) {
   try {
     const { trendData } = await request.json()
 
     if (!trendData) {
       return NextResponse.json(
-        { error: 'Missing trend data' },
+        { error: 'トレンドデータが不足しています' },
         { status: 400 }
       )
     }
 
-    // Multi-agent analysis using Claude
+    // Claude を用いたマルチエージェント分析
     const message = await anthropic.messages.create({
       model: 'claude-3-5-sonnet-20241022',
       max_tokens: 1024,
@@ -45,12 +47,12 @@ Format as JSON with keys: keyInsights, implementationTips, predictedImpact
     const responseText =
       message.content[0].type === 'text' ? message.content[0].text : ''
 
-    // Parse JSON response
+    // JSON レスポンスをパース
     const jsonMatch = responseText.match(/\{[\s\S]*\}/)
     const analysis = jsonMatch ? JSON.parse(jsonMatch[0]) : {
-      keyInsights: ['Unable to analyze trend'],
-      implementationTips: ['Check trend data'],
-      predictedImpact: 'Unknown',
+      keyInsights: ['トレンド分析が失敗しました'],
+      implementationTips: ['トレンドデータを確認してください'],
+      predictedImpact: '不明',
     }
 
     return NextResponse.json({
@@ -58,11 +60,11 @@ Format as JSON with keys: keyInsights, implementationTips, predictedImpact
       rawResponse: responseText,
     })
   } catch (error) {
-    console.error('Analysis error:', error)
+    console.error('分析エラー:', error)
     return NextResponse.json(
       {
         error:
-          error instanceof Error ? error.message : 'Analysis failed',
+          error instanceof Error ? error.message : '分析に失敗しました',
       },
       { status: 500 }
     )

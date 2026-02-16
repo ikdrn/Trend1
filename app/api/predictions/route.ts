@@ -1,10 +1,12 @@
 import { NextResponse } from 'next/server'
 import { Anthropic } from '@anthropic-ai/sdk'
 
+// Anthropic Claude API クライアントの初期化
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 })
 
+// トレンド予測用の GET エンドポイント - Claude による2週間先の予測
 export async function GET() {
   try {
     const message = await anthropic.messages.create({
@@ -78,11 +80,11 @@ Format as JSON array with these fields exactly. Return ONLY the JSON array, no o
       return NextResponse.json({ predictions })
     }
   } catch (error) {
-    console.error('Prediction error:', error)
+    console.error('予測エラー:', error)
     return NextResponse.json(
       {
         error:
-          error instanceof Error ? error.message : 'Prediction failed',
+          error instanceof Error ? error.message : '予測生成に失敗しました',
       },
       { status: 500 }
     )

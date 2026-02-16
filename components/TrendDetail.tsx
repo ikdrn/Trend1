@@ -6,10 +6,12 @@ import SaveButton from './SaveButton'
 import ShareButton from './ShareButton'
 import type { Trend } from '@/lib/types'
 
+// トレンド詳細ページコンポーネント - 個別トレンドの詳細情報を表示
 export default function TrendDetail({ trend }: { trend: Trend }) {
   const [showAnalysis, setShowAnalysis] = useState(false)
   const [loading, setLoading] = useState(false)
 
+  // Claude AI による分析を実行
   const handleAnalyze = async () => {
     setLoading(true)
     try {
@@ -18,7 +20,7 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ trendData: trend }),
       })
-      // In real app, would update state with response
+      // 本アプリではレスポンスで状態を更新
       setShowAnalysis(true)
     } finally {
       setLoading(false)
@@ -49,7 +51,7 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 p-6 bg-gradient-to-r from-blue-50 to-purple-50 dark:from-slate-800 dark:to-slate-700 rounded-lg">
           <div>
             <div className="text-sm text-slate-600 dark:text-slate-400 font-semibold mb-2">
-              HOT SCORE
+              ホットスコア
             </div>
             <div className="text-4xl font-bold text-blue-600 dark:text-blue-400">
               {trend.hotScore}/100
@@ -57,29 +59,29 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
           </div>
           <div>
             <div className="text-sm text-slate-600 dark:text-slate-400 font-semibold mb-2">
-              IMPLEMENTATION
+              実装難度
             </div>
             <div className="text-3xl">
               {'⬜'.repeat(5 - trend.implementationDifficulty)}
               {'🟦'.repeat(trend.implementationDifficulty)}
             </div>
             <div className="text-xs text-slate-600 dark:text-slate-400 mt-2">
-              Difficulty Level: {trend.implementationDifficulty}/5
+              難度レベル: {trend.implementationDifficulty}/5
             </div>
           </div>
           <div>
             <div className="text-sm text-slate-600 dark:text-slate-400 font-semibold mb-2">
-              IMPACT
+              インパクト
             </div>
             <div className="text-3xl">{'⭐'.repeat(trend.impactScore)}</div>
             <div className="text-xs text-slate-600 dark:text-slate-400 mt-2">
-              Impact Level: {trend.impactScore}/5
+              インパクトレベル: {trend.impactScore}/5
             </div>
           </div>
         </div>
 
         <div className="mb-6">
-          <h2 className="text-2xl font-bold mb-3">📝 Summary</h2>
+          <h2 className="text-2xl font-bold mb-3">📝 サマリー</h2>
           <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
             {trend.summary}
           </p>
@@ -90,13 +92,13 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
           className="btn-primary mb-6"
           disabled={loading}
         >
-          {loading ? 'Analyzing...' : '🤖 Get AI Analysis'}
+          {loading ? '分析中...' : '🤖 AI 分析を取得'}
         </button>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">
         <div className="card">
-          <h3 className="text-xl font-bold mb-4">🎯 Key Insights</h3>
+          <h3 className="text-xl font-bold mb-4">🎯 主要洞察</h3>
           <ul className="space-y-3">
             {trend.keyInsights.map((insight, i) => (
               <li key={i} className="flex gap-3">
@@ -110,7 +112,7 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
         </div>
 
         <div className="card">
-          <h3 className="text-xl font-bold mb-4">💡 Implementation Tips</h3>
+          <h3 className="text-xl font-bold mb-4">💡 実装のコツ</h3>
           <ul className="space-y-3">
             {trend.implementationTips.map((tip, i) => (
               <li key={i} className="flex gap-3">
@@ -126,7 +128,7 @@ export default function TrendDetail({ trend }: { trend: Trend }) {
 
       {trend.relatedResources.length > 0 && (
         <div className="card mt-6">
-          <h3 className="text-xl font-bold mb-4">🔗 Related Resources</h3>
+          <h3 className="text-xl font-bold mb-4">🔗 関連リソース</h3>
           <div className="space-y-2">
             {trend.relatedResources.map((resource, i) => (
               <a

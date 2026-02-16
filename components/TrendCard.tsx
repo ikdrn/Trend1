@@ -5,7 +5,9 @@ import { motion } from 'framer-motion'
 import SaveButton from './SaveButton'
 import type { Trend } from '@/lib/types'
 
+// トレンドカードコンポーネント - グリッドに表示される個別トレンドカード
 export default function TrendCard({ trend }: { trend: Trend }) {
+  // ホットスコアに基づいて色を決定
   const getScoreColor = (score: number) => {
     if (score >= 85) return 'text-red-600 dark:text-red-400'
     if (score >= 70) return 'text-orange-600 dark:text-orange-400'
@@ -35,7 +37,7 @@ export default function TrendCard({ trend }: { trend: Trend }) {
           <div className="flex gap-6 mb-4">
             <div>
               <div className="text-xs text-slate-500 dark:text-slate-400 uppercase font-semibold">
-                Hot Score
+                ホットスコア
               </div>
               <div className={`text-3xl font-bold ${getScoreColor(trend.hotScore)}`}>
                 {trend.hotScore}
@@ -43,7 +45,7 @@ export default function TrendCard({ trend }: { trend: Trend }) {
             </div>
             <div>
               <div className="text-xs text-slate-500 dark:text-slate-400 uppercase font-semibold">
-                Impact
+                インパクト
               </div>
               <div className="text-2xl">
                 {'⭐'.repeat(trend.impactScore)}
@@ -55,7 +57,7 @@ export default function TrendCard({ trend }: { trend: Trend }) {
             <span className="badge">{trend.category}</span>
             {trend.sources.length > 0 && (
               <span className="text-xs bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 px-3 py-1 rounded-full">
-                {trend.sources.length} sources
+                {trend.sources.length} 件のソース
               </span>
             )}
           </div>

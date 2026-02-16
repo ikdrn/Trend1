@@ -3,13 +3,15 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
+// サイドバーのナビゲーション項目
 const navItems = [
-  { href: '/', label: '📊 Dashboard', icon: '📊' },
-  { href: '/favorites', label: '❤️ Favorites', icon: '❤️' },
-  { href: '/predictions', label: '🔮 Predictions', icon: '🔮' },
-  { href: '/settings', label: '⚙️ Settings', icon: '⚙️' },
+  { href: '/', label: '📊 ダッシュボード', icon: '📊' },
+  { href: '/favorites', label: '❤️ お気に入り', icon: '❤️' },
+  { href: '/predictions', label: '🔮 予測', icon: '🔮' },
+  { href: '/settings', label: '⚙️ 設定', icon: '⚙️' },
 ]
 
+// サイドバーコンポーネント - 左側のナビゲーション（タブレット以上で表示）
 export default function Sidebar() {
   const pathname = usePathname()
 

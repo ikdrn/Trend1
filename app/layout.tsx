@@ -4,18 +4,20 @@ import './globals.css'
 import Header from '@/components/Header'
 import Sidebar from '@/components/Sidebar'
 
+// アプリケーションのメタデータ
 export const metadata: Metadata = {
-  title: 'TrendAgent - AI Technology Trends Analyzer',
-  description: 'Real-time technology trends analysis powered by Claude AI agents',
+  title: 'TrendAgent - AI駆動型技術トレンド分析ツール',
+  description: 'Claude AI エージェント で駆動するリアルタイム技術トレンド分析',
 }
 
+// ルートレイアウト - アプリケーション全体の構造を定義
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="ja">
       <body className="bg-white dark:bg-slate-950 text-slate-950 dark:text-white">
         <div className="flex h-screen">
           <Sidebar />

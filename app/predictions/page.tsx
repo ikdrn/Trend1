@@ -10,21 +10,24 @@ interface Prediction {
   timeline: string
 }
 
+// AI予測ページ - Claude による2週間先のトレンド予測を表示
 export default function PredictionsPage() {
   const [predictions, setPredictions] = useState<Prediction[]>([])
   const [loading, setLoading] = useState(true)
 
+  // コンポーネントマウント時に予測を取得
   useEffect(() => {
     fetchPredictions()
   }, [])
 
+  // API から予測データを取得
   const fetchPredictions = async () => {
     try {
       const response = await fetch('/api/predictions')
       const data = await response.json()
       setPredictions(data.predictions)
     } catch (err) {
-      console.error('Failed to fetch predictions:', err)
+      console.error('予測の取得に失敗:', err)
     } finally {
       setLoading(false)
     }
@@ -34,9 +37,9 @@ export default function PredictionsPage() {
 
   return (
     <div>
-      <h1 className="text-3xl font-bold mb-2">🔮 AI Predictions</h1>
+      <h1 className="text-3xl font-bold mb-2">🔮 AI 予測</h1>
       <p className="text-slate-600 dark:text-slate-400 mb-6">
-        Expected technology trends for the next 2 weeks (powered by Claude AI)
+        次の2週間の予想トレンド（Claude AI による予測）
       </p>
 
       <div className="grid gap-6">
@@ -53,7 +56,7 @@ export default function PredictionsPage() {
             </div>
             <p className="text-slate-700 dark:text-slate-300 mb-3">{pred.rationale}</p>
             <div className="text-sm text-slate-500 dark:text-slate-400">
-              📅 Timeline: {pred.timeline}
+              📅 時期: {pred.timeline}
             </div>
           </div>
         ))}

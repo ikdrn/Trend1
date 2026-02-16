@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 import type { Trend } from '@/lib/types'
 
-// Mock trending data - in production, this would fetch from real sources
+// モックトレンドデータ - 本番環境では実際のソースから取得
 const mockTrends: Trend[] = [
   {
     id: 'ai-agents',
@@ -128,6 +128,7 @@ const mockTrends: Trend[] = [
   },
 ]
 
+// トレンド一覧を取得する API エンドポイント
 export async function GET() {
   try {
     return NextResponse.json({
@@ -136,7 +137,7 @@ export async function GET() {
     })
   } catch (error) {
     return NextResponse.json(
-      { error: 'Failed to fetch trends' },
+      { error: 'トレンド取得に失敗しました' },
       { status: 500 }
     )
   }

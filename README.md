@@ -1,223 +1,223 @@
-# 🚀 TrendAgent - AI-Powered Technology Trend Analyzer
+# 🚀 TrendAgent - AI駆動型技術トレンド分析ツール
 
-A real-time technology trend analyzer powered by Claude AI Agents. TrendAgent automatically monitors, analyzes, and generates actionable insights from the latest technology trends across multiple sources.
+Claude AIエージェントで駆動するリアルタイム技術トレンド分析ツール。複数のデータソースから最新の技術トレンドを自動監視・分析し、実装可能なインサイトを生成します。
 
-## ✨ Features
+## ✨ 主な機能
 
-- **🤖 Multi-Agent AI Analysis**: Claude AI agents work together to analyze trends
-  - Data Collection Agent: Aggregates information from multiple sources
-  - Analysis Agent: Extracts patterns and key insights
-  - Insight Generator: Creates actionable recommendations
+- **🤖 マルチエージェントAI分析**: 複数のClaudeエージェントが連携してトレンドを分析
+  - データ収集エージェント：複数ソースから情報を集約
+  - 分析エージェント：パターンと重要な洞察を抽出
+  - インサイト生成エージェント：実装可能な推奨事項を作成
 
-- **📊 Interactive Dashboard**: Beautiful, responsive trend visualization
-  - Hot Score (0-100) with color-coded indicators
-  - Implementation difficulty radar charts
-  - Impact score visualization
-  - Real-time trend grid
+- **📊 インタラクティブダッシュボード**: 美しく反応的なトレンド可視化
+  - ホットスコア（0-100）カラーコード表示
+  - 実装難度のレーダーチャート
+  - インパクトスコアの可視化
+  - リアルタイムトレンドグリッド
 
-- **🔮 AI Predictions**: 2-week trend forecasts powered by Claude
-- **❤️ Save & Share**: bookmark favorite trends, share with team
-- **🌓 Dark Mode**: Full dark mode support with system preference detection
-- **📱 Responsive Design**: Works seamlessly on mobile, tablet, desktop
+- **🔮 AI予測**: Claude による2週間先のトレンド予測
+- **❤️ 保存・シェア**: お気に入りトレンド保存、チームと共有
+- **🌓 ダークモード**: システム設定に応じた自動ダークモード対応
+- **📱 レスポンシブ設計**: モバイル・タブレット・デスクトップ完全対応
 
-## 🎯 Trend Focus (February 2026)
+## 🎯 トレンドフォーカス（2026年2月）
 
-This application directly leverages the **hottest technology trend of February 2026**:
+このアプリケーションは**2026年2月のホットトレンド**を直接活用しています:
 
-### **Multi-Agent AI Systems** 🔥
+### **マルチエージェントAIシステム** 🔥
 
-**Why This Trend?**
-- **1,445%** increase in multi-agent system inquiries (Gartner, Q1 2024 → Q2 2025)
-- Market growth: $7.8B → $52B by 2030
-- Enterprise adoption accelerating: 40% of apps embedding AI agents by end of 2026
-- Major platform releases: OpenAI Frontier, Anthropic Cowork, Snowflake × OpenAI partnership
+**なぜこのトレンド？**
+- **1,445%** のマルチエージェントシステム問い合わせ増加（Gartner, Q1 2024 → Q2 2025）
+- 市場規模成長：$7.8B → $52B（2030年予測）
+- エンタープライズ導入加速：2026年末までにアプリの40%がAIエージェント埋め込み
+- 主要プラットフォームリリース：OpenAI Frontier、Anthropic Cowork、Snowflake × OpenAI パートナーシップ
 
-**Application Impact:**
-TrendAgent uses multi-agent architecture where specialized Claude agents:
-1. Collect and aggregate trend data
-2. Analyze patterns independently
-3. Generate cross-validated insights
-4. Predict future trends with confidence scoring
+**アプリケーション実装:**
+TrendAgentはマルチエージェント設計により、特化したClaudeエージェントが：
+1. トレンドデータの収集と集約
+2. パターンの独立分析
+3. クロスバリデーション済みインサイト生成
+4. 信頼度付きの将来トレンド予測
 
-This directly implements the 2026 paradigm shift from single monolithic AI to coordinated specialist teams.
+これは単一の大規模AIから複数の専門エージェントチームへの2026年のパラダイムシフトを直接実装しています。
 
-## 🛠️ Tech Stack
+## 🛠️ 技術スタック
 
-- **Frontend**: Next.js 14+ (App Router), React 18, TypeScript
-- **Styling**: Tailwind CSS with dark mode support
-- **Animations**: Framer Motion
-- **Charts**: Recharts
-- **Backend**: Next.js API Routes (Node.js)
-- **AI**: Anthropic Claude API (3.5 Sonnet model)
-- **Data**: Real trend sources + localStorage for user selections
-- **Deployment**: Render.com
+- **フロントエンド**: Next.js 14+（App Router）、React 18、TypeScript
+- **スタイリング**: Tailwind CSS（ダークモード対応）
+- **アニメーション**: Framer Motion
+- **グラフ**: Recharts
+- **バックエンド**: Next.js API Routes（Node.js）
+- **AI**: Anthropic Claude API（3.5 Sonnet モデル）
+- **データ**: リアルタイムトレンドソース + ユーザー選択の localStorage
+- **デプロイ**: Render.com
 
-## 🚀 Quick Start
+## 🚀 クイックスタート
 
-### Prerequisites
+### 必要な準備
 - Node.js 18+
-- npm or yarn
-- Anthropic API key ([get one free](https://console.anthropic.com/))
+- npm または yarn
+- Anthropic APIキー（[無料で取得](https://console.anthropic.com/)）
 
-### Local Development
+### ローカル開発環境
 
-1. **Clone the repository**
+1. **リポジトリをクローン**
    ```bash
    git clone https://github.com/yourusername/trend-agent.git
    cd trend-agent
    ```
 
-2. **Install dependencies**
+2. **依存関係をインストール**
    ```bash
    npm install
    ```
 
-3. **Set up environment variables**
+3. **環境変数を設定**
    ```bash
    cp .env.local.example .env.local
    ```
 
-   Edit `.env.local` and add your Anthropic API key:
+   `.env.local` を編集して Anthropic APIキーを追加:
    ```
    ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
    ```
 
-4. **Run the development server**
+4. **開発サーバーを起動**
    ```bash
    npm run dev
    ```
 
-5. **Open in browser**
-   Navigate to http://localhost:3000
+5. **ブラウザで開く**
+   http://localhost:3000 にアクセス
 
-## 📊 Usage
+## 📊 使い方
 
-### Dashboard
-- View trending technologies sorted by hot score
-- Click on any trend card for detailed analysis
-- See implementation difficulty, impact level, and AI insights
+### ダッシュボード
+- ホットスコア順にソート済みのトレンド技術を表示
+- トレンドカードをクリックして詳細分析を表示
+- 実装難度、インパクトレベル、AI洞察を確認
 
-### Saving Trends
-- Click the ❤️ button on any trend to save
-- View all saved trends in the Favorites page
-- Saved data persists in browser localStorage
+### トレンドの保存
+- トレンドの ❤️ ボタンをクリックして保存
+- 保存済みトレンドは「お気に入り」ページで確認
+- 保存データはブラウザの localStorage に永続化
 
-### AI Predictions
-- Visit the Predictions page for 2-week forecasts
-- Each prediction includes confidence score and rationale
-- Powered by Claude's analysis of current trends
+### AI予測
+- 「予測」ページで2週間先のトレンド予測を確認
+- 各予測には信頼度スコアと根拠が含まれる
+- Claudeによる現在のトレンド分析で駆動
 
-### Sharing
-- Use the Share button on trend details
-- Web Share API supported (native share on mobile)
-- Falls back to clipboard on desktop
+### シェア機能
+- トレンド詳細ページの「シェア」ボタンを使用
+- Web Share API対応（モバイルでネイティブシェア）
+- デスクトップではクリップボードにフォールバック
 
-## 🚀 Deployment to Render.com
+## 🚀 Render.comへのデプロイ
 
-### Step 1: Prepare Repository
+### ステップ1: リポジトリを準備
 ```bash
 git init
 git add .
 git commit -m "Initial TrendAgent commit"
 ```
 
-### Step 2: Create Render Service
-1. Go to [render.com](https://render.com)
-2. Sign up/log in
-3. Click "New +" → "Web Service"
-4. Connect your GitHub repository
+### ステップ2: Renderサービスを作成
+1. [render.com](https://render.com) にアクセス
+2. サインアップ/ログイン
+3. 「New +」→「Web Service」をクリック
+4. GitHubリポジトリを接続
 
-### Step 3: Configure Service
-- **Name**: trend-agent
-- **Runtime**: Node
-- **Build Command**:
+### ステップ3: サービスを設定
+- **名前**: trend-agent
+- **ランタイム**: Node
+- **ビルドコマンド**:
   ```
   npm install && npm run build
   ```
-- **Start Command**:
+- **スタートコマンド**:
   ```
   npm run start
   ```
-- **Environment**:
-  - Add `ANTHROPIC_API_KEY` with your API key
+- **環境変数**:
+  - `ANTHROPIC_API_KEY` をAPIキーで設定
 
-### Step 4: Deploy
-- Click "Create Web Service"
-- Render will automatically deploy
-- Your app will be live at `https://trend-agent-xxx.onrender.com`
+### ステップ4: デプロイ
+- 「Create Web Service」をクリック
+- Renderが自動的にデプロイ
+- アプリは `https://trend-agent-xxx.onrender.com` で動作開始
 
-### Environment Variables on Render
-In the Render dashboard:
-1. Go to your service
+### Renderの環境変数設定
+Renderダッシュボードで：
+1. あなたのサービスにアクセス
 2. Settings → Environment
-3. Add:
+3. 以下を追加:
    ```
    ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
    NODE_ENV=production
    ```
 
-## 🔐 API Key Setup
+## 🔐 APIキーの設定
 
 ### Anthropic Claude API
 
-1. **Get your API key**
-   - Visit https://console.anthropic.com/
-   - Sign up for free or log in
-   - Navigate to API Keys
-   - Create a new API key
-   - Copy and save securely
+1. **APIキーを取得**
+   - https://console.anthropic.com/ にアクセス
+   - 無料サインアップまたはログイン
+   - API Keys に移動
+   - 新しいAPIキーを作成
+   - 安全に保存
 
-2. **Set locally**
+2. **ローカルで設定**
    ```bash
    export ANTHROPIC_API_KEY="sk-ant-..."
    npm run dev
    ```
 
-3. **Set on Render**
-   - Go to your Render service
+3. **Renderで設定**
+   - Renderサービスにアクセス
    - Settings → Environment Variables
-   - Add `ANTHROPIC_API_KEY`
+   - `ANTHROPIC_API_KEY` を追加
 
-**⚠️ Security Note**: Never commit `.env.local` to version control. Use environment variables for production.
+**⚠️ セキュリティ注意**: `.env.local` をバージョン管理にコミットしないこと。本番環境では環境変数を使用してください。
 
-## 📁 Project Structure
+## 📁 プロジェクト構成
 
 ```
 trend-agent/
 ├── app/                      # Next.js App Router
-│   ├── layout.tsx           # Root layout
-│   ├── page.tsx             # Dashboard
-│   ├── trends/[id]/page.tsx # Trend detail
-│   ├── favorites/page.tsx   # Saved trends
-│   ├── predictions/page.tsx # AI predictions
-│   ├── settings/page.tsx    # Settings
-│   └── api/                 # Backend APIs
-├── components/              # React components
+│   ├── layout.tsx           # ルートレイアウト
+│   ├── page.tsx             # ダッシュボード
+│   ├── trends/[id]/page.tsx # トレンド詳細
+│   ├── favorites/page.tsx   # 保存済みトレンド
+│   ├── predictions/page.tsx # AI予測
+│   ├── settings/page.tsx    # 設定
+│   └── api/                 # バックエンド API
+├── components/              # React コンポーネント
 │   ├── Header.tsx
 │   ├── Sidebar.tsx
 │   ├── TrendCard.tsx
 │   ├── TrendDetail.tsx
 │   └── ...
-├── lib/                     # Utilities & types
+├── lib/                     # ユーティリティ & 型定義
 │   ├── types.ts
 │   ├── api.ts
 │   └── utils.ts
-├── public/                  # Static assets
+├── public/                  # 静的アセット
 └── README.md
 ```
 
-## 🔌 API Endpoints
+## 🔌 APIエンドポイント
 
 ### GET `/api/trends`
-Returns list of current trending technologies with analysis.
+現在のトレンド技術リストを分析付きで取得。
 
-**Response:**
+**レスポンス例:**
 ```json
 {
   "trends": [
     {
       "id": "ai-agents",
-      "title": "Multi-Agent AI Systems",
+      "title": "マルチエージェントAIシステム",
       "hotScore": 95,
       "category": "AI",
       "impactScore": 5,
@@ -229,16 +229,16 @@ Returns list of current trending technologies with analysis.
 ```
 
 ### POST `/api/analyze`
-Requests Claude AI analysis of a specific trend.
+特定のトレンドについてClaudeのAI分析をリクエスト。
 
-**Request:**
+**リクエスト:**
 ```json
 {
-  "trendData": { /* Trend object */ }
+  "trendData": { /* トレンドオブジェクト */ }
 }
 ```
 
-**Response:**
+**レスポンス例:**
 ```json
 {
   "analysis": { ... },
@@ -249,53 +249,53 @@ Requests Claude AI analysis of a specific trend.
 ```
 
 ### GET `/api/predictions`
-Gets AI-generated predictions for next 2 weeks.
+次の2週間のAI生成予測を取得。
 
-**Response:**
+**レスポンス例:**
 ```json
 {
   "predictions": [
     {
-      "trend": "Enterprise AI Agent Deployment",
+      "trend": "エンタープライズAIエージェント導入",
       "confidence": 92,
       "rationale": "...",
-      "timeline": "Next 7-10 days"
+      "timeline": "今後7-10日"
     }
   ]
 }
 ```
 
-## 🎨 Customization
+## 🎨 カスタマイズ
 
-### Dark Mode
-- Automatically detects system preference
-- Toggle with 🌙 button in header
-- Preference saved in localStorage
+### ダークモード
+- システム設定を自動検出
+- ヘッダーの 🌙 ボタンで切り替え
+- 設定は localStorage に保存
 
-### Adding New Trends
-Edit `/app/api/trends/route.ts` to add custom trend data:
+### 新しいトレンドを追加
+`/app/api/trends/route.ts` を編集してカスタムトレンドデータを追加:
 
 ```typescript
 const mockTrends: Trend[] = [
   {
     id: 'your-trend',
-    title: 'Your Trend Title',
+    title: 'あなたのトレンドタイトル',
     hotScore: 85,
-    // ... other properties
+    // ... その他のプロパティ
   },
 ]
 ```
 
-### Modifying Colors
-Edit `tailwind.config.ts` to customize theme colors used throughout the app.
+### 色をカスタマイズ
+`tailwind.config.ts` を編集してアプリ全体で使用するテーマ色をカスタマイズ。
 
-## 🧪 Testing
+## 🧪 テスト
 
 ```bash
-# Type checking
+# 型チェック
 npm run type-check
 
-# Linting (if configured)
+# リンティング（設定済みの場合）
 npm run lint
 ```
 
@@ -353,44 +353,44 @@ npm run lint
 
 - [Artificial Intelligence - AI Update, February 6, 2026 | MarketingProfs](https://www.marketingprofs.com/opinions/2026/54257/ai-update-february-6-2026-ai-news-and-views-from-the-past-week) - AIニュースウィークリーアップデート
 
-## 🤝 Contributing
+## 🤝 貢献
 
-Contributions welcome! Please:
+貢献を歓迎します！以下の手順でお願いします:
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+1. リポジトリをフォーク
+2. フィーチャーブランチを作成（`git checkout -b feature/amazing-feature`）
+3. 変更をコミット（`git commit -m '新機能追加'`）
+4. ブランチにプッシュ（`git push origin feature/amazing-feature`）
+5. プルリクエストを開く
 
-## 📝 License
+## 📝 ライセンス
 
-MIT License - see LICENSE file for details
+MIT ライセンス - 詳細は LICENSE ファイルを参照
 
-## ✅ Verification & Originality
+## ✅ 検証・オリジナル性
 
-### ✓ Trend Utilization Verification
+### ✓ トレンド活用度の検証
 
-**TrendAgent successfully leverages the "Multi-Agent AI Systems" trend:**
+**TrendAgent が「マルチエージェントAIシステム」トレンドを成功裏に活用:**
 
-1. **Architecture**: Multi-agent design with separate data collection, analysis, and insight generation agents
-2. **AI Backend**: Uses Claude API to orchestrate specialized agents
-3. **Current Events**: Directly references February 2026 trends (OpenAI Frontier, Anthropic Cowork, Snowflake partnership)
-4. **Market Alignment**: Addresses the 1,445% surge in multi-agent system inquiries
-5. **Enterprise Focus**: Built for CTO/team leads managing AI adoption
+1. **アーキテクチャ**: データ収集、分析、インサイト生成エージェントの分離したマルチエージェント設計
+2. **AIバックエンド**: Claude API を使用して専門化したエージェントを統合
+3. **現在のイベント**: 2026年2月のトレンドに直接参照（OpenAI Frontier、Anthropic Cowork、Snowflakeパートナーシップ）
+4. **市場適合性**: マルチエージェントシステム問い合わせの1,445%増加に対応
+5. **エンタープライズ対応**: CTO・AI導入チームリーダー向けに構築
 
-### ✓ Originality Check
+### ✓ オリジナル性確認
 
-**Verified against ikdrn GitHub repositories:**
-- ✓ No existing AI Agent dashboard app
-- ✓ No existing trend analyzer with multi-agent backend
-- ✓ MCP_manabu is for MCP learning (different purpose)
-- ✓ Unique combination of Claude agents + trend analysis + Next.js dashboard
+**ikdrn GitHubリポジトリに対して検証:**
+- ✓ 既存のAIエージェントダッシュボードアプリなし
+- ✓ マルチエージェントバックエンド付きトレンド分析ツールなし
+- ✓ MCP_manabu は MCP学習用（異なる目的）
+- ✓ Claudeエージェント + トレンド分析 + Next.jsダッシュボードの独自組み合わせ
 
-**Conclusion:** TrendAgent is a novel, original application that directly capitalizes on the hottest February 2026 technology trend while providing practical value to technical teams.
+**結論:** TrendAgent は2026年2月の最ホットなテック トレンドを直接活用した革新的でオリジナルなアプリケーションで、技術チームに実践的な価値を提供します。
 
 ---
 
-**Made with 🚀 by leveraging cutting-edge technology trends**
+**最新のテクノロジートレンドを活用して開発 🚀**
 
-Last Updated: February 15, 2026
+最終更新: 2026年2月15日
